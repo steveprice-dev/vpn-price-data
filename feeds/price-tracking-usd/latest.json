@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "feed_type": "all_provider_price_tracking",
-  "generated_at": "2026-11-30T08:43:00Z",
+  "generated_at": "2026-12-01T16:23:12Z",
   "validation_status": "automated_unreviewed",
   "manual_review_required": true,
   "currency_scope": "USD",
@@ -211,8 +211,8 @@
       "provider_id": "protonvpn",
       "provider_name": "Proton VPN",
       "record_count": 4,
-      "fresh_record_count": 4,
-      "trend_eligible_record_count": 3,
+      "fresh_record_count": 2,
+      "trend_eligible_record_count": 1,
       "status": "current",
       "issue": null,
       "capture_results": {}
@@ -307,7 +307,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -355,14 +355,14 @@
           "url": "https://adguard-vpn.com/en/license.html",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "37bf9a391b7de82366ced0a411d13885618712cf217c7f8cdc30d3b8e6a3e7b3"
+          "content_sha256": "a2b7219881348f7a5856ab5e3333796e57c82bffff8fa5a017ed4eb6a360f329"
         },
         {
           "page_id": "terms-of-sale",
           "url": "https://adguard-vpn.com/en/terms-of-sale.html",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "328f736ee097f16fca80534eeee970884ef3d1f13a6632593986516fcaff3aa6"
+          "content_sha256": "71c34a0d34b03c94a68e6029528b088fb651f4f079fcb5afcf64b7ad6c679963"
         }
       ],
       "policy_sources": [],
@@ -370,7 +370,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://adguard-vpn.com/en/license.html",
-      "evidence_sha256": "37bf9a391b7de82366ced0a411d13885618712cf217c7f8cdc30d3b8e6a3e7b3",
+      "evidence_sha256": "a2b7219881348f7a5856ab5e3333796e57c82bffff8fa5a017ed4eb6a360f329",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "f024817f0596364805ca"
@@ -383,7 +383,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -431,14 +431,14 @@
           "url": "https://adguard-vpn.com/en/license.html",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "37bf9a391b7de82366ced0a411d13885618712cf217c7f8cdc30d3b8e6a3e7b3"
+          "content_sha256": "a2b7219881348f7a5856ab5e3333796e57c82bffff8fa5a017ed4eb6a360f329"
         },
         {
           "page_id": "terms-of-sale",
           "url": "https://adguard-vpn.com/en/terms-of-sale.html",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "328f736ee097f16fca80534eeee970884ef3d1f13a6632593986516fcaff3aa6"
+          "content_sha256": "71c34a0d34b03c94a68e6029528b088fb651f4f079fcb5afcf64b7ad6c679963"
         }
       ],
       "policy_sources": [],
@@ -446,7 +446,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://adguard-vpn.com/en/license.html",
-      "evidence_sha256": "37bf9a391b7de82366ced0a411d13885618712cf217c7f8cdc30d3b8e6a3e7b3",
+      "evidence_sha256": "a2b7219881348f7a5856ab5e3333796e57c82bffff8fa5a017ed4eb6a360f329",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "8a71e36e9ebb993b48b3"
@@ -459,7 +459,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -467,9 +467,9 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 2.04,
+      "advertised_monthly": 2.99,
       "advertised_monthly_status": "machine_extracted",
-      "intro_total": 48.96,
+      "intro_total": 71.76,
       "intro_total_status": "derived",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
@@ -477,9 +477,9 @@
       "free_months_status": "machine_extracted",
       "service_months": 24,
       "service_months_status": "derived",
-      "effective_intro_monthly": 2.04,
+      "effective_intro_monthly": 2.99,
       "effective_intro_monthly_status": "derived",
-      "advertised_discount_pct": 83,
+      "advertised_discount_pct": 75,
       "advertised_discount_pct_status": "machine_extracted",
       "reference_price_total": 287.76,
       "reference_price_total_status": "derived",
@@ -489,7 +489,7 @@
       "renewal_period_months_status": "machine_extracted",
       "effective_renewal_monthly": 11.99,
       "effective_renewal_monthly_status": "derived",
-      "renewal_increase_pct": 487.7451,
+      "renewal_increase_pct": 301.0033,
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
@@ -507,14 +507,14 @@
           "url": "https://adguard-vpn.com/en/license.html",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "37bf9a391b7de82366ced0a411d13885618712cf217c7f8cdc30d3b8e6a3e7b3"
+          "content_sha256": "a2b7219881348f7a5856ab5e3333796e57c82bffff8fa5a017ed4eb6a360f329"
         },
         {
           "page_id": "terms-of-sale",
           "url": "https://adguard-vpn.com/en/terms-of-sale.html",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "328f736ee097f16fca80534eeee970884ef3d1f13a6632593986516fcaff3aa6"
+          "content_sha256": "71c34a0d34b03c94a68e6029528b088fb651f4f079fcb5afcf64b7ad6c679963"
         }
       ],
       "policy_sources": [],
@@ -522,7 +522,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://adguard-vpn.com/en/license.html",
-      "evidence_sha256": "37bf9a391b7de82366ced0a411d13885618712cf217c7f8cdc30d3b8e6a3e7b3",
+      "evidence_sha256": "a2b7219881348f7a5856ab5e3333796e57c82bffff8fa5a017ed4eb6a360f329",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "6d0758eecf8533b29cbb"
@@ -535,7 +535,7 @@
       "billing_type": "manual_renewal_prepaid",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -588,7 +588,7 @@
           "url": "https://docs.amnezia.org/faq/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "acbb588d8060ffc87e14ac823e5ce13d1fa652e4ecea4f3d79847a551837abd7"
+          "content_sha256": "04dbb41fc44bc5eae5be83f09ac8cd064c3faebb3c2cdc1b470633d6e9563f3b"
         }
       ],
       "policy_sources": [],
@@ -609,7 +609,7 @@
       "billing_type": "manual_renewal_prepaid",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -662,7 +662,7 @@
           "url": "https://docs.amnezia.org/faq/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "acbb588d8060ffc87e14ac823e5ce13d1fa652e4ecea4f3d79847a551837abd7"
+          "content_sha256": "04dbb41fc44bc5eae5be83f09ac8cd064c3faebb3c2cdc1b470633d6e9563f3b"
         }
       ],
       "policy_sources": [],
@@ -683,7 +683,7 @@
       "billing_type": "manual_renewal_prepaid",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -736,7 +736,7 @@
           "url": "https://docs.amnezia.org/faq/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "acbb588d8060ffc87e14ac823e5ce13d1fa652e4ecea4f3d79847a551837abd7"
+          "content_sha256": "04dbb41fc44bc5eae5be83f09ac8cd064c3faebb3c2cdc1b470633d6e9563f3b"
         }
       ],
       "policy_sources": [],
@@ -757,7 +757,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -803,7 +803,7 @@
           "url": "https://www.bitdefender.com/en-us/consumer/vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "27b305cc1b668949301a2a830629c1275ad0bdde2b2d8e5ac3ea57d2048fdf8d"
+          "content_sha256": "5feb88be385ab0c49a048149523cbc3eb0bb3381cb29ba0259ed8d8f5def3b81"
         }
       ],
       "policy_sources": [],
@@ -811,7 +811,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.bitdefender.com/en-us/consumer/vpn",
-      "evidence_sha256": "27b305cc1b668949301a2a830629c1275ad0bdde2b2d8e5ac3ea57d2048fdf8d",
+      "evidence_sha256": "5feb88be385ab0c49a048149523cbc3eb0bb3381cb29ba0259ed8d8f5def3b81",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "1de6d72895f26c2f907e"
@@ -824,7 +824,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -868,14 +868,14 @@
           "url": "https://www.cyberghostvpn.com/en_US/buy/cyberghost-vpn-3",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "0383fecbe132919e43a2cbfb673ca9ef75df9bef6478acc440ca5c6843a80b8b"
+          "content_sha256": "595c58e7a526bea4a3b3736bb14d8363c8ea78eabb761958aff282a88c2b5e93"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.cyberghostvpn.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a16b87dde4c11192d83ac9c671a92f462cd7c902f6b1009c72c1128f61f088b1"
+          "content_sha256": "c36df3c53128e95b15bb19d1190b3cd0d432c24932a253225ee06bee4181348b"
         }
       ],
       "policy_sources": [],
@@ -883,7 +883,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.cyberghostvpn.com/en_US/buy/cyberghost-vpn-3",
-      "evidence_sha256": "0383fecbe132919e43a2cbfb673ca9ef75df9bef6478acc440ca5c6843a80b8b",
+      "evidence_sha256": "595c58e7a526bea4a3b3736bb14d8363c8ea78eabb761958aff282a88c2b5e93",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "99223943df9bfd6a7d80"
@@ -896,7 +896,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -940,14 +940,14 @@
           "url": "https://www.cyberghostvpn.com/en_US/buy/cyberghost-vpn-3",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "0383fecbe132919e43a2cbfb673ca9ef75df9bef6478acc440ca5c6843a80b8b"
+          "content_sha256": "595c58e7a526bea4a3b3736bb14d8363c8ea78eabb761958aff282a88c2b5e93"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.cyberghostvpn.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a16b87dde4c11192d83ac9c671a92f462cd7c902f6b1009c72c1128f61f088b1"
+          "content_sha256": "c36df3c53128e95b15bb19d1190b3cd0d432c24932a253225ee06bee4181348b"
         }
       ],
       "policy_sources": [],
@@ -955,7 +955,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.cyberghostvpn.com/en_US/buy/cyberghost-vpn-3",
-      "evidence_sha256": "0383fecbe132919e43a2cbfb673ca9ef75df9bef6478acc440ca5c6843a80b8b",
+      "evidence_sha256": "595c58e7a526bea4a3b3736bb14d8363c8ea78eabb761958aff282a88c2b5e93",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "a10c0ec3cefc954267d7"
@@ -968,7 +968,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1012,22 +1012,22 @@
           "url": "https://www.cyberghostvpn.com/en_US/buy/cyberghost-vpn-3",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "0383fecbe132919e43a2cbfb673ca9ef75df9bef6478acc440ca5c6843a80b8b"
+          "content_sha256": "595c58e7a526bea4a3b3736bb14d8363c8ea78eabb761958aff282a88c2b5e93"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.cyberghostvpn.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a16b87dde4c11192d83ac9c671a92f462cd7c902f6b1009c72c1128f61f088b1"
+          "content_sha256": "c36df3c53128e95b15bb19d1190b3cd0d432c24932a253225ee06bee4181348b"
         }
       ],
       "policy_sources": [],
       "policy_observed_at": null,
-      "checkout_observed_at": "2026-11-30T08:44:10Z",
+      "checkout_observed_at": "2026-12-01T16:24:31Z",
       "checkout_evidence_sha256": "cc0dc4a1b171ce75ae7bc3321005781df5f96a2cf7556fab813824879e1b3780",
       "source_url": "https://www.cyberghostvpn.com/en_US/buy/cyberghost-vpn-3",
-      "evidence_sha256": "0383fecbe132919e43a2cbfb673ca9ef75df9bef6478acc440ca5c6843a80b8b",
+      "evidence_sha256": "595c58e7a526bea4a3b3736bb14d8363c8ea78eabb761958aff282a88c2b5e93",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9b06d0c17218c15f2d81"
@@ -1040,7 +1040,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1084,7 +1084,7 @@
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a"
+          "content_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346"
         }
       ],
       "policy_sources": [],
@@ -1092,7 +1092,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/pricing",
-      "evidence_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a",
+      "evidence_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c1aba8446995ec634d5f"
@@ -1105,13 +1105,13 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
       "tax_treatment_claim": "sales_tax_calculated_at_checkout",
-      "promotion_label": "Black Friday Sale",
-      "promotion_theme": "black_friday",
+      "promotion_label": "Cyber Monday Sale",
+      "promotion_theme": "cyber_monday",
       "review_status": "automated_unreviewed",
       "advertised_monthly": 3.99,
       "advertised_monthly_status": "machine_extracted",
@@ -1149,21 +1149,21 @@
           "url": "https://www.expressvpn.com/order",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "405bd4bdcd3461b2649d54ee4b61206f872afed402a62ee7633f3bcb6eaea63d"
+          "content_sha256": "8263fa2ac0087dca0d78689235479b8fbec6fdc7326ed6238653de0706513382"
         },
         {
           "page_id": "pricing-monthly",
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a"
+          "content_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.expressvpn.com/black-friday-cyber-monday",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "73aefc2af3d0ea6098fe39bcb721bf0ba850c2e676c5fbddfffb73f2712f3181"
+          "content_sha256": "b4789bf5f5e538d202fa9a4b77961a4f9ea8f748e8e0c4d2e5783f8572947be6"
         }
       ],
       "policy_sources": [],
@@ -1171,7 +1171,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/order",
-      "evidence_sha256": "405bd4bdcd3461b2649d54ee4b61206f872afed402a62ee7633f3bcb6eaea63d",
+      "evidence_sha256": "8263fa2ac0087dca0d78689235479b8fbec6fdc7326ed6238653de0706513382",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "39a9b73f246181cea35a"
@@ -1184,7 +1184,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1228,7 +1228,7 @@
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a"
+          "content_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346"
         }
       ],
       "policy_sources": [],
@@ -1236,7 +1236,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/pricing",
-      "evidence_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a",
+      "evidence_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "4b673d9d848424a0f4b4"
@@ -1249,13 +1249,13 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
       "tax_treatment_claim": "sales_tax_calculated_at_checkout",
-      "promotion_label": "Black Friday Sale",
-      "promotion_theme": "black_friday",
+      "promotion_label": "Cyber Monday Sale",
+      "promotion_theme": "cyber_monday",
       "review_status": "automated_unreviewed",
       "advertised_monthly": 2.79,
       "advertised_monthly_status": "machine_extracted",
@@ -1293,21 +1293,21 @@
           "url": "https://www.expressvpn.com/order",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "405bd4bdcd3461b2649d54ee4b61206f872afed402a62ee7633f3bcb6eaea63d"
+          "content_sha256": "8263fa2ac0087dca0d78689235479b8fbec6fdc7326ed6238653de0706513382"
         },
         {
           "page_id": "pricing-monthly",
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a"
+          "content_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.expressvpn.com/black-friday-cyber-monday",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "73aefc2af3d0ea6098fe39bcb721bf0ba850c2e676c5fbddfffb73f2712f3181"
+          "content_sha256": "b4789bf5f5e538d202fa9a4b77961a4f9ea8f748e8e0c4d2e5783f8572947be6"
         }
       ],
       "policy_sources": [],
@@ -1315,7 +1315,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/order",
-      "evidence_sha256": "405bd4bdcd3461b2649d54ee4b61206f872afed402a62ee7633f3bcb6eaea63d",
+      "evidence_sha256": "8263fa2ac0087dca0d78689235479b8fbec6fdc7326ed6238653de0706513382",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c4e4f04326538a8b0dc9"
@@ -1328,7 +1328,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1372,7 +1372,7 @@
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a"
+          "content_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346"
         }
       ],
       "policy_sources": [],
@@ -1380,7 +1380,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/pricing",
-      "evidence_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a",
+      "evidence_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c5f48a94b4894273fe64"
@@ -1393,13 +1393,13 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
       "tax_treatment_claim": "sales_tax_calculated_at_checkout",
-      "promotion_label": "Black Friday Sale",
-      "promotion_theme": "black_friday",
+      "promotion_label": "Cyber Monday Sale",
+      "promotion_theme": "cyber_monday",
       "review_status": "automated_unreviewed",
       "advertised_monthly": 6.99,
       "advertised_monthly_status": "machine_extracted",
@@ -1437,21 +1437,21 @@
           "url": "https://www.expressvpn.com/order",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "405bd4bdcd3461b2649d54ee4b61206f872afed402a62ee7633f3bcb6eaea63d"
+          "content_sha256": "8263fa2ac0087dca0d78689235479b8fbec6fdc7326ed6238653de0706513382"
         },
         {
           "page_id": "pricing-monthly",
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1c064df6c4b6c997f927a7a13af0b7efa53b0b3640dd4d61b19a4a19a368b27a"
+          "content_sha256": "3b9c425585a8a709fb603af0369a4535c9f955ac47ed69d137fc702c1d854346"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.expressvpn.com/black-friday-cyber-monday",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "73aefc2af3d0ea6098fe39bcb721bf0ba850c2e676c5fbddfffb73f2712f3181"
+          "content_sha256": "b4789bf5f5e538d202fa9a4b77961a4f9ea8f748e8e0c4d2e5783f8572947be6"
         }
       ],
       "policy_sources": [],
@@ -1459,7 +1459,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/order",
-      "evidence_sha256": "405bd4bdcd3461b2649d54ee4b61206f872afed402a62ee7633f3bcb6eaea63d",
+      "evidence_sha256": "8263fa2ac0087dca0d78689235479b8fbec6fdc7326ed6238653de0706513382",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "bb5916aff709eb98d90f"
@@ -1472,7 +1472,7 @@
       "billing_type": "lifetime",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1518,14 +1518,14 @@
           "url": "https://fastestvpn.com/buy-vpn-p",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "fc8c9d4bce97bfeeb4291a299d20793842708e08e7de3170f8c7d0e2f1f3e285"
+          "content_sha256": "a68ec07a2bb98878ebdb0e0cb7c653c721cbf2b1df0e541fe47741b9e6f89612"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://fastestvpn.com/terms-of-service",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "d3585fc3b76ef8301121a95f5913878d6cb3b85b2bb642a4035be0eae073a8de"
+          "content_sha256": "69615f595083ed91fc0861a06a8f97a58b8345f7783b7dafcd296c68aa10e759"
         }
       ],
       "policy_sources": [],
@@ -1533,7 +1533,7 @@
       "checkout_observed_at": "2026-08-10T11:06:55Z",
       "checkout_evidence_sha256": "f133fd1ec099f66178521437bb1b306d2b65d973a266c3865dda0d20e0fe97f6",
       "source_url": "https://fastestvpn.com/buy-vpn-p",
-      "evidence_sha256": "fc8c9d4bce97bfeeb4291a299d20793842708e08e7de3170f8c7d0e2f1f3e285",
+      "evidence_sha256": "a68ec07a2bb98878ebdb0e0cb7c653c721cbf2b1df0e541fe47741b9e6f89612",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "1b696d283c5aa5fe0f44"
@@ -1546,7 +1546,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1593,14 +1593,14 @@
           "url": "https://fastestvpn.com/buy-vpn-p",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "fc8c9d4bce97bfeeb4291a299d20793842708e08e7de3170f8c7d0e2f1f3e285"
+          "content_sha256": "a68ec07a2bb98878ebdb0e0cb7c653c721cbf2b1df0e541fe47741b9e6f89612"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://fastestvpn.com/terms-of-service",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "d3585fc3b76ef8301121a95f5913878d6cb3b85b2bb642a4035be0eae073a8de"
+          "content_sha256": "69615f595083ed91fc0861a06a8f97a58b8345f7783b7dafcd296c68aa10e759"
         }
       ],
       "policy_sources": [],
@@ -1608,7 +1608,7 @@
       "checkout_observed_at": "2026-08-10T11:06:55Z",
       "checkout_evidence_sha256": "4b9772020f8756504076286cfd33e7a20e11732fe5a5927ef22697e417dc232c",
       "source_url": "https://fastestvpn.com/buy-vpn-p",
-      "evidence_sha256": "fc8c9d4bce97bfeeb4291a299d20793842708e08e7de3170f8c7d0e2f1f3e285",
+      "evidence_sha256": "a68ec07a2bb98878ebdb0e0cb7c653c721cbf2b1df0e541fe47741b9e6f89612",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "aea4d3e244ce122ac574"
@@ -1621,7 +1621,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1668,14 +1668,14 @@
           "url": "https://fastestvpn.com/buy-vpn-p",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "fc8c9d4bce97bfeeb4291a299d20793842708e08e7de3170f8c7d0e2f1f3e285"
+          "content_sha256": "a68ec07a2bb98878ebdb0e0cb7c653c721cbf2b1df0e541fe47741b9e6f89612"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://fastestvpn.com/terms-of-service",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "d3585fc3b76ef8301121a95f5913878d6cb3b85b2bb642a4035be0eae073a8de"
+          "content_sha256": "69615f595083ed91fc0861a06a8f97a58b8345f7783b7dafcd296c68aa10e759"
         }
       ],
       "policy_sources": [],
@@ -1683,7 +1683,7 @@
       "checkout_observed_at": "2026-08-10T11:06:55Z",
       "checkout_evidence_sha256": "09c52bc9202d08dc9319f2a7beceb92f6dd42f767364afdf746eb67ed3360697",
       "source_url": "https://fastestvpn.com/buy-vpn-p",
-      "evidence_sha256": "fc8c9d4bce97bfeeb4291a299d20793842708e08e7de3170f8c7d0e2f1f3e285",
+      "evidence_sha256": "a68ec07a2bb98878ebdb0e0cb7c653c721cbf2b1df0e541fe47741b9e6f89612",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "5997cf2283c085061e2b"
@@ -1691,12 +1691,12 @@
     {
       "provider_id": "hideme",
       "provider_name": "hide.me",
-      "plan_id": "12-month-plus-4-free",
-      "plan_name": "16 months including 4 extra",
+      "plan_id": "12-month-plus-3-free",
+      "plan_name": "15 months including 3 extra",
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1704,17 +1704,17 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 3.44,
+      "advertised_monthly": 3.67,
       "advertised_monthly_status": "machine_extracted",
       "intro_total": 54.99,
       "intro_total_status": "machine_extracted",
       "paid_months": 12,
       "paid_months_status": "machine_extracted",
-      "free_months": 4,
+      "free_months": 3,
       "free_months_status": "machine_extracted",
-      "service_months": 16,
+      "service_months": 15,
       "service_months_status": "derived",
-      "effective_intro_monthly": 3.4369,
+      "effective_intro_monthly": 3.666,
       "effective_intro_monthly_status": "derived",
       "advertised_discount_pct": null,
       "advertised_discount_pct_status": "not_visible",
@@ -1722,9 +1722,9 @@
       "reference_price_total_status": "not_visible",
       "renewal_total": 54.99,
       "renewal_total_status": "machine_extracted",
-      "renewal_period_months": 16,
+      "renewal_period_months": 15,
       "renewal_period_months_status": "machine_extracted",
-      "effective_renewal_monthly": 3.4369,
+      "effective_renewal_monthly": 3.666,
       "effective_renewal_monthly_status": "derived",
       "renewal_increase_pct": 0,
       "renewal_increase_pct_status": "derived",
@@ -1740,14 +1740,14 @@
           "url": "https://hide.me/en/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b"
+          "content_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://hide.me/en/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "467b95c24bfbabf74cc6f897c7f48ac6fd2ca0cae8e75960e83eec385dbe7cc2"
+          "content_sha256": "2b9904b4576c1e4a946bdeb38dd07f251bf1f3daadfb54bdd26da1c4ddd72b48"
         }
       ],
       "policy_sources": [],
@@ -1755,20 +1755,20 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://hide.me/en/pricing",
-      "evidence_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b",
+      "evidence_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
-      "series_id": "d1baab6c404c89faf975"
+      "series_id": "5d1b8444dd25fb349e7c"
     },
     {
       "provider_id": "hideme",
       "provider_name": "hide.me",
-      "plan_id": "24-month-plus-6-free",
-      "plan_name": "30 months including 6 extra",
+      "plan_id": "24-month-plus-5-free",
+      "plan_name": "29 months including 5 extra",
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1776,17 +1776,17 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 2.33,
+      "advertised_monthly": 2.41,
       "advertised_monthly_status": "machine_extracted",
       "intro_total": 69.99,
       "intro_total_status": "machine_extracted",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
-      "free_months": 6,
+      "free_months": 5,
       "free_months_status": "machine_extracted",
-      "service_months": 30,
+      "service_months": 29,
       "service_months_status": "derived",
-      "effective_intro_monthly": 2.333,
+      "effective_intro_monthly": 2.4134,
       "effective_intro_monthly_status": "derived",
       "advertised_discount_pct": null,
       "advertised_discount_pct_status": "not_visible",
@@ -1794,9 +1794,9 @@
       "reference_price_total_status": "not_visible",
       "renewal_total": 69.99,
       "renewal_total_status": "machine_extracted",
-      "renewal_period_months": 30,
+      "renewal_period_months": 29,
       "renewal_period_months_status": "machine_extracted",
-      "effective_renewal_monthly": 2.333,
+      "effective_renewal_monthly": 2.4134,
       "effective_renewal_monthly_status": "derived",
       "renewal_increase_pct": 0,
       "renewal_increase_pct_status": "derived",
@@ -1812,14 +1812,14 @@
           "url": "https://hide.me/en/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b"
+          "content_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://hide.me/en/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "467b95c24bfbabf74cc6f897c7f48ac6fd2ca0cae8e75960e83eec385dbe7cc2"
+          "content_sha256": "2b9904b4576c1e4a946bdeb38dd07f251bf1f3daadfb54bdd26da1c4ddd72b48"
         }
       ],
       "policy_sources": [],
@@ -1827,10 +1827,10 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://hide.me/en/pricing",
-      "evidence_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b",
+      "evidence_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
-      "series_id": "c05ede1b4025aeab614d"
+      "series_id": "54691a62908a69b5e598"
     },
     {
       "provider_id": "hideme",
@@ -1840,7 +1840,7 @@
       "billing_type": "free",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1884,14 +1884,14 @@
           "url": "https://hide.me/en/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b"
+          "content_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://hide.me/en/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "467b95c24bfbabf74cc6f897c7f48ac6fd2ca0cae8e75960e83eec385dbe7cc2"
+          "content_sha256": "2b9904b4576c1e4a946bdeb38dd07f251bf1f3daadfb54bdd26da1c4ddd72b48"
         }
       ],
       "policy_sources": [],
@@ -1899,7 +1899,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://hide.me/en/pricing",
-      "evidence_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b",
+      "evidence_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "6e41d8522297af0c1a9d"
@@ -1912,7 +1912,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -1956,14 +1956,14 @@
           "url": "https://hide.me/en/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b"
+          "content_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://hide.me/en/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "467b95c24bfbabf74cc6f897c7f48ac6fd2ca0cae8e75960e83eec385dbe7cc2"
+          "content_sha256": "2b9904b4576c1e4a946bdeb38dd07f251bf1f3daadfb54bdd26da1c4ddd72b48"
         }
       ],
       "policy_sources": [],
@@ -1971,7 +1971,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://hide.me/en/pricing",
-      "evidence_sha256": "bb19f3df59e35c9a2a3d4c088bc8ba9a98ba4f056a0119bf4addc29a1e4b7e3b",
+      "evidence_sha256": "5afd58076324674cf4ed6d0491b1cfd45f94cd772ce966d878493e0549ca0914",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "cc3f918ed9500225c87a"
@@ -1984,7 +1984,7 @@
       "billing_type": "free",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2049,7 +2049,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2116,7 +2116,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2183,7 +2183,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2227,14 +2227,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2242,7 +2242,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "15a6dcc0a1e41673fee7"
@@ -2255,7 +2255,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2299,14 +2299,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2314,7 +2314,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9255b1a4418c8a6de9ee"
@@ -2327,7 +2327,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2335,9 +2335,9 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 3.29,
+      "advertised_monthly": 3.59,
       "advertised_monthly_status": "machine_extracted",
-      "intro_total": 78.96,
+      "intro_total": 86.16,
       "intro_total_status": "machine_extracted",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
@@ -2345,7 +2345,7 @@
       "free_months_status": "machine_extracted",
       "service_months": 24,
       "service_months_status": "derived",
-      "effective_intro_monthly": 3.29,
+      "effective_intro_monthly": 3.59,
       "effective_intro_monthly_status": "derived",
       "advertised_discount_pct": null,
       "advertised_discount_pct_status": "not_visible",
@@ -2371,14 +2371,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2386,7 +2386,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "12b684f005f73453ee8a"
@@ -2399,7 +2399,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2443,14 +2443,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2458,7 +2458,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "6120d42811947a5fe398"
@@ -2471,7 +2471,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2515,14 +2515,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2530,7 +2530,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "177d4e3cf205477ba0fa"
@@ -2543,7 +2543,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2551,9 +2551,9 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 2.79,
+      "advertised_monthly": 3.09,
       "advertised_monthly_status": "machine_extracted",
-      "intro_total": 66.96,
+      "intro_total": 74.16,
       "intro_total_status": "machine_extracted",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
@@ -2561,7 +2561,7 @@
       "free_months_status": "machine_extracted",
       "service_months": 24,
       "service_months_status": "derived",
-      "effective_intro_monthly": 2.79,
+      "effective_intro_monthly": 3.09,
       "effective_intro_monthly_status": "derived",
       "advertised_discount_pct": null,
       "advertised_discount_pct_status": "not_visible",
@@ -2587,14 +2587,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2602,7 +2602,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "6755222731d432bd5ae9"
@@ -2615,7 +2615,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2659,14 +2659,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [
@@ -2675,14 +2675,14 @@
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "078b5825594199a4baad"
@@ -2695,7 +2695,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2739,14 +2739,14 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
       "policy_sources": [],
@@ -2754,7 +2754,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "a64171eebe99aefe2876"
@@ -2767,7 +2767,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2775,9 +2775,9 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 2.19,
+      "advertised_monthly": 2.39,
       "advertised_monthly_status": "machine_extracted",
-      "intro_total": 52.56,
+      "intro_total": 57.36,
       "intro_total_status": "machine_extracted",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
@@ -2785,20 +2785,20 @@
       "free_months_status": "machine_extracted",
       "service_months": 24,
       "service_months_status": "derived",
-      "effective_intro_monthly": 2.19,
+      "effective_intro_monthly": 2.39,
       "effective_intro_monthly_status": "derived",
       "advertised_discount_pct": null,
       "advertised_discount_pct_status": "not_visible",
       "reference_price_total": 359.76,
       "reference_price_total_status": "machine_extracted",
-      "renewal_total": 99.99,
-      "renewal_total_status": "checkout_observed",
-      "renewal_period_months": 12,
-      "renewal_period_months_status": "checkout_observed",
-      "effective_renewal_monthly": 8.3325,
-      "effective_renewal_monthly_status": "derived",
-      "renewal_increase_pct": 280.4795,
-      "renewal_increase_pct_status": "derived",
+      "renewal_total": null,
+      "renewal_total_status": "not_visible",
+      "renewal_period_months": null,
+      "renewal_period_months_status": "not_visible",
+      "effective_renewal_monthly": null,
+      "effective_renewal_monthly_status": "not_visible",
+      "renewal_increase_pct": null,
+      "renewal_increase_pct_status": "not_visible",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
       "freshness_status": "current",
@@ -2811,30 +2811,22 @@
           "url": "https://www.ipvanish.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58"
+          "content_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238"
         },
         {
           "page_id": "checkout-plans",
           "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
+          "content_sha256": "424402a10cf724e00e0f3023c5500df73b9a3124d68394d8cdfccd41fc7f08fd"
         }
       ],
-      "policy_sources": [
-        {
-          "page_id": "checkout-plans",
-          "url": "https://checkout.ipvanish.com/checkout/address-payment-method",
-          "result": "ok",
-          "method": "automated_browser",
-          "content_sha256": "7032d8f18c86e294a8ae3d9814f72667424630c35c0c67ec12822f4b15ed38e7"
-        }
-      ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_sources": [],
+      "policy_observed_at": null,
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ipvanish.com/pricing/",
-      "evidence_sha256": "49358d2a0ef274e0a3a1ef96149cf73f0ee99713f31974073a6f3b0f71f3ce58",
+      "evidence_sha256": "73c31279378e57ff799a4c9f8937db881f90a2ee0bfe8c6ff319df73c5ef7238",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "aba22e43d743604eb363"
@@ -2847,7 +2839,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2895,7 +2887,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -2917,7 +2909,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "50bff4862e9fa44ac52a"
@@ -2930,7 +2922,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -2978,7 +2970,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3000,7 +2992,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "3d204e2346317a8773d3"
@@ -3013,7 +3005,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3061,7 +3053,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3083,7 +3075,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "bdeb44ff06a59b8e7200"
@@ -3096,7 +3088,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3144,7 +3136,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3166,7 +3158,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "ffb1e78a13bf6ec8ae7f"
@@ -3179,7 +3171,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3227,7 +3219,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3249,7 +3241,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "4ff12af7f5ff572bdfb2"
@@ -3262,7 +3254,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3310,7 +3302,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3332,7 +3324,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "ac8328f24181b53e90da"
@@ -3345,7 +3337,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3393,7 +3385,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3415,7 +3407,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "276e4886e35a90384fb0"
@@ -3428,7 +3420,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3476,7 +3468,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3498,7 +3490,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "f66a9788ebaed29bd954"
@@ -3511,7 +3503,7 @@
       "billing_type": "prepaid_optional_auto_renewal",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3559,7 +3551,7 @@
           "url": "https://www.ivpn.net/en/pricing/",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4"
+          "content_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374"
         },
         {
           "page_id": "payment-privacy",
@@ -3581,7 +3573,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ivpn.net/en/pricing/",
-      "evidence_sha256": "fbc853885b0accf0680bf1f5d6f11c42bcc58cb06477e2686e6d6a4e6ed332c4",
+      "evidence_sha256": "0d5bde0cd058bb69200cbe731e850ad16af9fe5570162b5c18dc83d5c581e374",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "be736aa9a49aa791df74"
@@ -3594,7 +3586,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3640,7 +3632,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "6ace6d8a94571d9928a6b25ecdc258e69e04b320765728c5eaed16ff5b3f241b"
+          "content_sha256": "c07a73936afff5d4dd3807ba41efc3600fe5048535e7171f28a87b0681d32a04"
         }
       ],
       "policy_sources": [],
@@ -3648,7 +3640,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "6ace6d8a94571d9928a6b25ecdc258e69e04b320765728c5eaed16ff5b3f241b",
+      "evidence_sha256": "c07a73936afff5d4dd3807ba41efc3600fe5048535e7171f28a87b0681d32a04",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "1a0748ac243468db4969"
@@ -3661,7 +3653,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3707,7 +3699,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1379602c175270885ff0ee67305889f668017e86b75d8fa684b77de74a3f2758"
+          "content_sha256": "f9f17b0b335fac65ef183b983073280cfb1d990bbe8d50d80ee1c82cfbd92d77"
         }
       ],
       "policy_sources": [],
@@ -3715,7 +3707,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "1379602c175270885ff0ee67305889f668017e86b75d8fa684b77de74a3f2758",
+      "evidence_sha256": "f9f17b0b335fac65ef183b983073280cfb1d990bbe8d50d80ee1c82cfbd92d77",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "4206df18707c2a8fad8f"
@@ -3728,7 +3720,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3774,7 +3766,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2c144390ce940a96de2235d595a71c3dd22fcb36f52a5cc75f8fcee477977451"
+          "content_sha256": "345ff986fc6fd6e864c94a87f436197503da0b2c5289043f0ae5c9486cffc1d0"
         }
       ],
       "policy_sources": [],
@@ -3782,7 +3774,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "2c144390ce940a96de2235d595a71c3dd22fcb36f52a5cc75f8fcee477977451",
+      "evidence_sha256": "345ff986fc6fd6e864c94a87f436197503da0b2c5289043f0ae5c9486cffc1d0",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "36ec23f148734beee42e"
@@ -3795,7 +3787,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3841,7 +3833,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "6ace6d8a94571d9928a6b25ecdc258e69e04b320765728c5eaed16ff5b3f241b"
+          "content_sha256": "c07a73936afff5d4dd3807ba41efc3600fe5048535e7171f28a87b0681d32a04"
         }
       ],
       "policy_sources": [],
@@ -3849,7 +3841,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "6ace6d8a94571d9928a6b25ecdc258e69e04b320765728c5eaed16ff5b3f241b",
+      "evidence_sha256": "c07a73936afff5d4dd3807ba41efc3600fe5048535e7171f28a87b0681d32a04",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "6f21ef69cab0c4d27c67"
@@ -3862,7 +3854,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3908,7 +3900,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1379602c175270885ff0ee67305889f668017e86b75d8fa684b77de74a3f2758"
+          "content_sha256": "f9f17b0b335fac65ef183b983073280cfb1d990bbe8d50d80ee1c82cfbd92d77"
         }
       ],
       "policy_sources": [],
@@ -3916,7 +3908,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "1379602c175270885ff0ee67305889f668017e86b75d8fa684b77de74a3f2758",
+      "evidence_sha256": "f9f17b0b335fac65ef183b983073280cfb1d990bbe8d50d80ee1c82cfbd92d77",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c2e7526d7b6c03f43dac"
@@ -3929,7 +3921,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -3975,7 +3967,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2c144390ce940a96de2235d595a71c3dd22fcb36f52a5cc75f8fcee477977451"
+          "content_sha256": "345ff986fc6fd6e864c94a87f436197503da0b2c5289043f0ae5c9486cffc1d0"
         }
       ],
       "policy_sources": [],
@@ -3983,7 +3975,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "2c144390ce940a96de2235d595a71c3dd22fcb36f52a5cc75f8fcee477977451",
+      "evidence_sha256": "345ff986fc6fd6e864c94a87f436197503da0b2c5289043f0ae5c9486cffc1d0",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "02841b503d4ba46ebbee"
@@ -3996,7 +3988,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4042,7 +4034,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "6ace6d8a94571d9928a6b25ecdc258e69e04b320765728c5eaed16ff5b3f241b"
+          "content_sha256": "c07a73936afff5d4dd3807ba41efc3600fe5048535e7171f28a87b0681d32a04"
         }
       ],
       "policy_sources": [],
@@ -4050,7 +4042,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "6ace6d8a94571d9928a6b25ecdc258e69e04b320765728c5eaed16ff5b3f241b",
+      "evidence_sha256": "c07a73936afff5d4dd3807ba41efc3600fe5048535e7171f28a87b0681d32a04",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "d2f5528fb7ad6b65761c"
@@ -4063,7 +4055,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4109,7 +4101,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "1379602c175270885ff0ee67305889f668017e86b75d8fa684b77de74a3f2758"
+          "content_sha256": "f9f17b0b335fac65ef183b983073280cfb1d990bbe8d50d80ee1c82cfbd92d77"
         }
       ],
       "policy_sources": [],
@@ -4117,7 +4109,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "1379602c175270885ff0ee67305889f668017e86b75d8fa684b77de74a3f2758",
+      "evidence_sha256": "f9f17b0b335fac65ef183b983073280cfb1d990bbe8d50d80ee1c82cfbd92d77",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "66e9b36887fb5f33a202"
@@ -4130,7 +4122,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4176,7 +4168,7 @@
           "url": "https://www.mysteriumvpn.com/vpn-pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2c144390ce940a96de2235d595a71c3dd22fcb36f52a5cc75f8fcee477977451"
+          "content_sha256": "345ff986fc6fd6e864c94a87f436197503da0b2c5289043f0ae5c9486cffc1d0"
         }
       ],
       "policy_sources": [],
@@ -4184,7 +4176,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.mysteriumvpn.com/vpn-pricing",
-      "evidence_sha256": "2c144390ce940a96de2235d595a71c3dd22fcb36f52a5cc75f8fcee477977451",
+      "evidence_sha256": "345ff986fc6fd6e864c94a87f436197503da0b2c5289043f0ae5c9486cffc1d0",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "85bf204c27df3f17f3be"
@@ -4197,7 +4189,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4241,7 +4233,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4249,7 +4241,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c9d6e66c13ea3844eb24"
@@ -4262,7 +4254,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4306,7 +4298,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4314,7 +4306,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "451aff131ba48a25b5bb"
@@ -4327,7 +4319,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4371,7 +4363,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4379,7 +4371,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "579703cff1c826628a10"
@@ -4392,7 +4384,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4436,7 +4428,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4444,7 +4436,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "d88ff6de13aeb48aa8e9"
@@ -4457,7 +4449,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4501,7 +4493,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4509,7 +4501,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "b93b86332a8e59ad08cc"
@@ -4522,7 +4514,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4566,7 +4558,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4574,7 +4566,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "6b37d0328405516fc762"
@@ -4587,7 +4579,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4631,7 +4623,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4639,7 +4631,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c4f4fdd740caa9a70846"
@@ -4652,7 +4644,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4696,7 +4688,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4704,7 +4696,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "97b11bf3e849da251cee"
@@ -4717,7 +4709,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4761,7 +4753,7 @@
           "url": "https://nordvpn.com/pricing/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e"
+          "content_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78"
         }
       ],
       "policy_sources": [],
@@ -4769,7 +4761,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://nordvpn.com/pricing/",
-      "evidence_sha256": "2ad50e36c6c79f2d0b5798754a816c2cc75c7a99f3ab35c93e61c4205966d54e",
+      "evidence_sha256": "116b48aac3ef2aee6c41593ff53fd79c44bb35c9a7f7ebd7f7ad462e1fe0ec78",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "41654ccbd1726a655829"
@@ -4782,7 +4774,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4826,14 +4818,14 @@
           "url": "https://us.norton.com/products/norton-vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1"
+          "content_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://us.norton.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "917f5750af08d003fcad473f586cac7b144ad4bf8279f1f496fd027db7dc94ed"
+          "content_sha256": "795b0b93b8d3210fb4cb53257e735f027ff30543511af9375866e38ea8cb2aa4"
         }
       ],
       "policy_sources": [],
@@ -4841,7 +4833,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://us.norton.com/products/norton-vpn",
-      "evidence_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1",
+      "evidence_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "d1ed17d73f84b1cefb8e"
@@ -4854,7 +4846,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4898,14 +4890,14 @@
           "url": "https://us.norton.com/products/norton-vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1"
+          "content_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://us.norton.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "917f5750af08d003fcad473f586cac7b144ad4bf8279f1f496fd027db7dc94ed"
+          "content_sha256": "795b0b93b8d3210fb4cb53257e735f027ff30543511af9375866e38ea8cb2aa4"
         }
       ],
       "policy_sources": [],
@@ -4913,7 +4905,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://us.norton.com/products/norton-vpn",
-      "evidence_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1",
+      "evidence_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "d4a6f88a86c3a1e7c571"
@@ -4926,7 +4918,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -4970,14 +4962,14 @@
           "url": "https://us.norton.com/products/norton-vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1"
+          "content_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://us.norton.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "917f5750af08d003fcad473f586cac7b144ad4bf8279f1f496fd027db7dc94ed"
+          "content_sha256": "795b0b93b8d3210fb4cb53257e735f027ff30543511af9375866e38ea8cb2aa4"
         }
       ],
       "policy_sources": [],
@@ -4985,7 +4977,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://us.norton.com/products/norton-vpn",
-      "evidence_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1",
+      "evidence_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "99ba42f2bb4578a13216"
@@ -4998,7 +4990,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5042,14 +5034,14 @@
           "url": "https://us.norton.com/products/norton-vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1"
+          "content_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://us.norton.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "917f5750af08d003fcad473f586cac7b144ad4bf8279f1f496fd027db7dc94ed"
+          "content_sha256": "795b0b93b8d3210fb4cb53257e735f027ff30543511af9375866e38ea8cb2aa4"
         }
       ],
       "policy_sources": [],
@@ -5057,7 +5049,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://us.norton.com/products/norton-vpn",
-      "evidence_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1",
+      "evidence_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "ee299819c8c5e5e4d345"
@@ -5070,7 +5062,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5114,14 +5106,14 @@
           "url": "https://us.norton.com/products/norton-vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1"
+          "content_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://us.norton.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "917f5750af08d003fcad473f586cac7b144ad4bf8279f1f496fd027db7dc94ed"
+          "content_sha256": "795b0b93b8d3210fb4cb53257e735f027ff30543511af9375866e38ea8cb2aa4"
         }
       ],
       "policy_sources": [],
@@ -5129,7 +5121,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://us.norton.com/products/norton-vpn",
-      "evidence_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1",
+      "evidence_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c33e1af41a076743d325"
@@ -5142,7 +5134,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5186,14 +5178,14 @@
           "url": "https://us.norton.com/products/norton-vpn",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1"
+          "content_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://us.norton.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "917f5750af08d003fcad473f586cac7b144ad4bf8279f1f496fd027db7dc94ed"
+          "content_sha256": "795b0b93b8d3210fb4cb53257e735f027ff30543511af9375866e38ea8cb2aa4"
         }
       ],
       "policy_sources": [],
@@ -5201,7 +5193,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://us.norton.com/products/norton-vpn",
-      "evidence_sha256": "60d52b8a2d7fa0a74068235fe6e8835e459e1f53c875c6e07cbb50f8de1feac1",
+      "evidence_sha256": "12fededc5f43cad6223ed05895fadb4cfcdda5cb35597c99ad1bb4b4ba7e0bdc",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "0f70c00b9305a56f10b0"
@@ -5214,7 +5206,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5262,14 +5254,14 @@
           "url": "https://www.ovpn.com/en/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "066a8719f9dc7b9b193758a9643adbcb994b37af383e37aec6188b10bd6546b6"
+          "content_sha256": "820b92874e232b5e7c5336567758ca1c6a93f21edb5c78ba24e3f3934e0b06d6"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://www.ovpn.com/en/tos",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "67f05f995d61885cf201afc84b2e3dce2556a4203309f3436678246ba1f6ebac"
+          "content_sha256": "13d95b6fdab23ece84b83b9a8ef3804a9d79add50c5c9a47b72202f9f8b344cc"
         },
         {
           "page_id": "advance-renewal",
@@ -5284,7 +5276,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ovpn.com/en/pricing",
-      "evidence_sha256": "066a8719f9dc7b9b193758a9643adbcb994b37af383e37aec6188b10bd6546b6",
+      "evidence_sha256": "820b92874e232b5e7c5336567758ca1c6a93f21edb5c78ba24e3f3934e0b06d6",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "0b6d3a8686a567c75ab6"
@@ -5297,7 +5289,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5345,14 +5337,14 @@
           "url": "https://www.ovpn.com/en/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "066a8719f9dc7b9b193758a9643adbcb994b37af383e37aec6188b10bd6546b6"
+          "content_sha256": "820b92874e232b5e7c5336567758ca1c6a93f21edb5c78ba24e3f3934e0b06d6"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://www.ovpn.com/en/tos",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "67f05f995d61885cf201afc84b2e3dce2556a4203309f3436678246ba1f6ebac"
+          "content_sha256": "13d95b6fdab23ece84b83b9a8ef3804a9d79add50c5c9a47b72202f9f8b344cc"
         },
         {
           "page_id": "advance-renewal",
@@ -5367,7 +5359,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ovpn.com/en/pricing",
-      "evidence_sha256": "066a8719f9dc7b9b193758a9643adbcb994b37af383e37aec6188b10bd6546b6",
+      "evidence_sha256": "820b92874e232b5e7c5336567758ca1c6a93f21edb5c78ba24e3f3934e0b06d6",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "ee1d85e944ca2c90dac0"
@@ -5380,7 +5372,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5428,14 +5420,14 @@
           "url": "https://www.ovpn.com/en/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "066a8719f9dc7b9b193758a9643adbcb994b37af383e37aec6188b10bd6546b6"
+          "content_sha256": "820b92874e232b5e7c5336567758ca1c6a93f21edb5c78ba24e3f3934e0b06d6"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://www.ovpn.com/en/tos",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "67f05f995d61885cf201afc84b2e3dce2556a4203309f3436678246ba1f6ebac"
+          "content_sha256": "13d95b6fdab23ece84b83b9a8ef3804a9d79add50c5c9a47b72202f9f8b344cc"
         },
         {
           "page_id": "advance-renewal",
@@ -5450,7 +5442,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.ovpn.com/en/pricing",
-      "evidence_sha256": "066a8719f9dc7b9b193758a9643adbcb994b37af383e37aec6188b10bd6546b6",
+      "evidence_sha256": "820b92874e232b5e7c5336567758ca1c6a93f21edb5c78ba24e3f3934e0b06d6",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "7b0c66caa2ffdc271461"
@@ -5463,7 +5455,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5507,22 +5499,22 @@
           "url": "https://www.privateinternetaccess.com/buy-vpn-online",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "562badfd1c4bc64ea481f1afce6ec667556a2751152d28a1929fc1e8c44016c9"
+          "content_sha256": "b109341a8c9469edac7629be27bbe636969237be071cdd716763f3e51a921aef"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.privateinternetaccess.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "989dc92d249b79b8041c071b147221a6768cf706dd78842dcc92493f32cd7d88"
+          "content_sha256": "67dfd034494848bf08153d31c7d5b2fc51a606e9e126e534c5a7fc3399700a60"
         }
       ],
       "policy_sources": [],
       "policy_observed_at": null,
-      "checkout_observed_at": "2026-11-30T08:44:10Z",
-      "checkout_evidence_sha256": "688b099d98588a4508e5f0d51ac3f12ebfee4c2387b2de34d02e3f4b7c92ae73",
+      "checkout_observed_at": "2026-12-01T16:24:31Z",
+      "checkout_evidence_sha256": "dc41a2382b92296087b29ff660f00f998ffc454c26e7f21a31388971e291a213",
       "source_url": "https://www.privateinternetaccess.com/buy-vpn-online",
-      "evidence_sha256": "562badfd1c4bc64ea481f1afce6ec667556a2751152d28a1929fc1e8c44016c9",
+      "evidence_sha256": "b109341a8c9469edac7629be27bbe636969237be071cdd716763f3e51a921aef",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "b69cc3decfc71859d9f5"
@@ -5535,7 +5527,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5579,14 +5571,14 @@
           "url": "https://www.privateinternetaccess.com/buy-vpn-online",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "562badfd1c4bc64ea481f1afce6ec667556a2751152d28a1929fc1e8c44016c9"
+          "content_sha256": "b109341a8c9469edac7629be27bbe636969237be071cdd716763f3e51a921aef"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.privateinternetaccess.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "989dc92d249b79b8041c071b147221a6768cf706dd78842dcc92493f32cd7d88"
+          "content_sha256": "67dfd034494848bf08153d31c7d5b2fc51a606e9e126e534c5a7fc3399700a60"
         }
       ],
       "policy_sources": [],
@@ -5594,7 +5586,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.privateinternetaccess.com/buy-vpn-online",
-      "evidence_sha256": "562badfd1c4bc64ea481f1afce6ec667556a2751152d28a1929fc1e8c44016c9",
+      "evidence_sha256": "b109341a8c9469edac7629be27bbe636969237be071cdd716763f3e51a921aef",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "8f59d6fc72b6dfab378c"
@@ -5607,7 +5599,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5651,22 +5643,22 @@
           "url": "https://www.privateinternetaccess.com/buy-vpn-online",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "562badfd1c4bc64ea481f1afce6ec667556a2751152d28a1929fc1e8c44016c9"
+          "content_sha256": "b109341a8c9469edac7629be27bbe636969237be071cdd716763f3e51a921aef"
         },
         {
           "page_id": "campaign-homepage",
           "url": "https://www.privateinternetaccess.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "989dc92d249b79b8041c071b147221a6768cf706dd78842dcc92493f32cd7d88"
+          "content_sha256": "67dfd034494848bf08153d31c7d5b2fc51a606e9e126e534c5a7fc3399700a60"
         }
       ],
       "policy_sources": [],
       "policy_observed_at": null,
-      "checkout_observed_at": "2026-11-30T08:44:10Z",
-      "checkout_evidence_sha256": "385089cb476b82c653605b5c48a3d321d11865c3f39f2a68e5475b39d83e5be2",
+      "checkout_observed_at": "2026-12-01T16:24:31Z",
+      "checkout_evidence_sha256": "d69e7f16b3d020600218e29b725bf88a799245b40f8ce7fea7b70ae9fb8ee382",
       "source_url": "https://www.privateinternetaccess.com/buy-vpn-online",
-      "evidence_sha256": "562badfd1c4bc64ea481f1afce6ec667556a2751152d28a1929fc1e8c44016c9",
+      "evidence_sha256": "b109341a8c9469edac7629be27bbe636969237be071cdd716763f3e51a921aef",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "93818126b5f7f6e58f37"
@@ -5679,7 +5671,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5758,7 +5750,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5837,7 +5829,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5916,7 +5908,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -5960,21 +5952,21 @@
           "url": "https://privatevpn.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "1048fc234188d79a8e25743c9f858780b5a38b23f18f95b07b59d3c22dc661e8"
+          "content_sha256": "78785fa7b77052f1258e7c68ab4ee525b090717b5d757beb92e72cacd77cd881"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://privatevpn.com/terms-of-use",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a22d4316b5bb1359f38d1e69258a134dfa408b96e9ec43b9c04dc42631997658"
+          "content_sha256": "80fc27257df9d38388deaffd712b7d015287654c2892f61833973e8a59017402"
         },
         {
           "page_id": "refund-policy",
           "url": "https://privatevpn.com/money-back-guarantee",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "480876574632586d273ce53c1702d17a5ae0772ce5f1b3e3331c62872f9b8c39"
+          "content_sha256": "d5124b5d9e3416f22291ffecc0b37d9b2309706c2507d20be4a2d7c676c2ef51"
         }
       ],
       "policy_sources": [],
@@ -5982,7 +5974,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://privatevpn.com/",
-      "evidence_sha256": "1048fc234188d79a8e25743c9f858780b5a38b23f18f95b07b59d3c22dc661e8",
+      "evidence_sha256": "78785fa7b77052f1258e7c68ab4ee525b090717b5d757beb92e72cacd77cd881",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "e3bc8931bebe6626cb5c"
@@ -5995,7 +5987,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6039,21 +6031,21 @@
           "url": "https://privatevpn.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "1048fc234188d79a8e25743c9f858780b5a38b23f18f95b07b59d3c22dc661e8"
+          "content_sha256": "78785fa7b77052f1258e7c68ab4ee525b090717b5d757beb92e72cacd77cd881"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://privatevpn.com/terms-of-use",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a22d4316b5bb1359f38d1e69258a134dfa408b96e9ec43b9c04dc42631997658"
+          "content_sha256": "80fc27257df9d38388deaffd712b7d015287654c2892f61833973e8a59017402"
         },
         {
           "page_id": "refund-policy",
           "url": "https://privatevpn.com/money-back-guarantee",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "480876574632586d273ce53c1702d17a5ae0772ce5f1b3e3331c62872f9b8c39"
+          "content_sha256": "d5124b5d9e3416f22291ffecc0b37d9b2309706c2507d20be4a2d7c676c2ef51"
         }
       ],
       "policy_sources": [],
@@ -6061,7 +6053,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://privatevpn.com/",
-      "evidence_sha256": "1048fc234188d79a8e25743c9f858780b5a38b23f18f95b07b59d3c22dc661e8",
+      "evidence_sha256": "78785fa7b77052f1258e7c68ab4ee525b090717b5d757beb92e72cacd77cd881",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "aa13905dca09a55acd3a"
@@ -6074,7 +6066,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6118,21 +6110,21 @@
           "url": "https://privatevpn.com/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "1048fc234188d79a8e25743c9f858780b5a38b23f18f95b07b59d3c22dc661e8"
+          "content_sha256": "78785fa7b77052f1258e7c68ab4ee525b090717b5d757beb92e72cacd77cd881"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://privatevpn.com/terms-of-use",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a22d4316b5bb1359f38d1e69258a134dfa408b96e9ec43b9c04dc42631997658"
+          "content_sha256": "80fc27257df9d38388deaffd712b7d015287654c2892f61833973e8a59017402"
         },
         {
           "page_id": "refund-policy",
           "url": "https://privatevpn.com/money-back-guarantee",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "480876574632586d273ce53c1702d17a5ae0772ce5f1b3e3331c62872f9b8c39"
+          "content_sha256": "d5124b5d9e3416f22291ffecc0b37d9b2309706c2507d20be4a2d7c676c2ef51"
         }
       ],
       "policy_sources": [],
@@ -6140,7 +6132,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://privatevpn.com/",
-      "evidence_sha256": "1048fc234188d79a8e25743c9f858780b5a38b23f18f95b07b59d3c22dc661e8",
+      "evidence_sha256": "78785fa7b77052f1258e7c68ab4ee525b090717b5d757beb92e72cacd77cd881",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "bf0b35869d43184eb82b"
@@ -6153,7 +6145,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6197,7 +6189,7 @@
           "url": "https://protonvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "81129880c82d6c7453af25235ca2c928c630fb9c16c2f40cfd9680a40ca2686b"
+          "content_sha256": "e99479f6b6a9ae22776273c4430b4325f5e4331b1ee944d511a877061b1b005a"
         }
       ],
       "policy_sources": [],
@@ -6205,7 +6197,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://protonvpn.com/pricing",
-      "evidence_sha256": "81129880c82d6c7453af25235ca2c928c630fb9c16c2f40cfd9680a40ca2686b",
+      "evidence_sha256": "e99479f6b6a9ae22776273c4430b4325f5e4331b1ee944d511a877061b1b005a",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "c8ea6937c927920d1510"
@@ -6221,11 +6213,11 @@
       "captured_at": "2026-11-30T08:43:00Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
-      "data_freshness_status": "current_capture",
+      "data_freshness_status": "carried_forward",
       "tax_treatment_claim": "not_disclosed",
       "promotion_label": null,
       "promotion_theme": null,
-      "review_status": "automated_unreviewed",
+      "review_status": "automated_stale_carry_forward",
       "advertised_monthly": 6.49,
       "advertised_monthly_status": "machine_extracted",
       "intro_total": 77.88,
@@ -6252,9 +6244,11 @@
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
-      "freshness_status": "current",
+      "freshness_status": "carried_forward",
       "validation_status": "automated_unreviewed",
-      "review_flags": [],
+      "review_flags": [
+        "current_capture_missing_carried_forward"
+      ],
       "manual_review_required": true,
       "sources": [
         {
@@ -6272,7 +6266,7 @@
       "source_url": "https://protonvpn.com/l/bf-vpn-offers-2026",
       "evidence_sha256": "e6e5015b9a8f579a2c95232efad164846e12e93dc1b7af7ad03737c4cd523af5",
       "source_kind": "partner_offer",
-      "trend_eligible": true,
+      "trend_eligible": false,
       "series_id": "1f5722ca64762cd3ab79"
     },
     {
@@ -6283,7 +6277,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6327,7 +6321,7 @@
           "url": "https://protonvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "81129880c82d6c7453af25235ca2c928c630fb9c16c2f40cfd9680a40ca2686b"
+          "content_sha256": "e99479f6b6a9ae22776273c4430b4325f5e4331b1ee944d511a877061b1b005a"
         }
       ],
       "policy_sources": [],
@@ -6335,7 +6329,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://protonvpn.com/pricing",
-      "evidence_sha256": "81129880c82d6c7453af25235ca2c928c630fb9c16c2f40cfd9680a40ca2686b",
+      "evidence_sha256": "e99479f6b6a9ae22776273c4430b4325f5e4331b1ee944d511a877061b1b005a",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "67e3f9a37b7509f2571a"
@@ -6351,11 +6345,11 @@
       "captured_at": "2026-11-30T08:43:00Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
-      "data_freshness_status": "current_capture",
+      "data_freshness_status": "carried_forward",
       "tax_treatment_claim": "not_disclosed",
       "promotion_label": null,
       "promotion_theme": null,
-      "review_status": "automated_unreviewed",
+      "review_status": "automated_stale_carry_forward",
       "advertised_monthly": 2.49,
       "advertised_monthly_status": "machine_extracted",
       "intro_total": 59.76,
@@ -6382,9 +6376,11 @@
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
-      "freshness_status": "current",
+      "freshness_status": "carried_forward",
       "validation_status": "automated_unreviewed",
-      "review_flags": [],
+      "review_flags": [
+        "current_capture_missing_carried_forward"
+      ],
       "manual_review_required": true,
       "sources": [
         {
@@ -6402,7 +6398,7 @@
       "source_url": "https://protonvpn.com/l/bf-vpn-offers-2026",
       "evidence_sha256": "e6e5015b9a8f579a2c95232efad164846e12e93dc1b7af7ad03737c4cd523af5",
       "source_kind": "partner_offer",
-      "trend_eligible": true,
+      "trend_eligible": false,
       "series_id": "9ed5c349fd23a320f6b6"
     },
     {
@@ -6413,7 +6409,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6457,21 +6453,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -6480,14 +6476,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "67b722a19e83936d6021"
@@ -6500,7 +6496,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6544,21 +6540,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -6567,14 +6563,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "7a1420c90eabe9d14fc5"
@@ -6587,7 +6583,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6631,21 +6627,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -6654,14 +6650,14 @@
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9ef28f8fe246a32043e3"
@@ -6674,7 +6670,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6718,21 +6714,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -6741,14 +6737,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "83c682dcb4df301d2a5b"
@@ -6761,7 +6757,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6805,21 +6801,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -6828,14 +6824,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "ecc17cfa3bde9fc528b9"
@@ -6848,7 +6844,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6892,21 +6888,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -6915,14 +6911,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "76b28aa98a9638cea67c"
@@ -6935,7 +6931,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -6979,21 +6975,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -7002,14 +6998,14 @@
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "5c6e7d0a29ea12b4f2c2"
@@ -7022,7 +7018,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7066,21 +7062,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -7089,14 +7085,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "0c3230ee62ce1cb4d49b"
@@ -7109,7 +7105,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7153,21 +7149,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -7176,14 +7172,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "77ad7155900ed68907d6"
@@ -7196,7 +7192,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7240,21 +7236,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -7263,14 +7259,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9bee0c9a4cd55199389a"
@@ -7283,7 +7279,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7327,21 +7323,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -7350,14 +7346,14 @@
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "70ca34c04ca69cec57a2"
@@ -7370,7 +7366,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7414,21 +7410,21 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://www.purevpn.com/subscription-renewal-plan",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "c7605c359e184ba11fbcb80a6d73abb59947f57a626cf976068eb78cbe3d7326"
+          "content_sha256": "3d73a17435717a40a4a556aff4ae75bea46775265bf1a8f86a9a93fdce5e5cb4"
         },
         {
           "page_id": "campaign-checkout",
           "url": "https://www.purevpn.com/limited-offer-bfcm",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "80bcbf60ba764584581f32e5d1634e47222c584a8cb78bacb51e44e24da226e1"
+          "content_sha256": "68d76e81748dec7cc4c110c15422bebba06640c07bc0e95de5861a114ef6ae93"
         }
       ],
       "policy_sources": [
@@ -7437,14 +7433,14 @@
           "url": "https://www.purevpn.com/order",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36"
+          "content_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3"
         }
       ],
-      "policy_observed_at": "2026-11-30T08:43:00Z",
+      "policy_observed_at": "2026-12-01T16:23:12Z",
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.purevpn.com/order",
-      "evidence_sha256": "531371fd282f794f9ec533d53c805c3a206814aa0ece4596bb2766e084609c36",
+      "evidence_sha256": "9ae45f4b0dfa2a408faba715a53471c29cd100d05a3dcdb33bd57151de27bed3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "ab9a86db7f19808994cb"
@@ -7457,7 +7453,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7501,7 +7497,7 @@
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9"
+          "content_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c"
         }
       ],
       "policy_sources": [],
@@ -7509,7 +7505,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://surfshark.com/pricing",
-      "evidence_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9",
+      "evidence_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "063dd05e9fb3945bc1a0"
@@ -7522,7 +7518,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7566,7 +7562,7 @@
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9"
+          "content_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c"
         }
       ],
       "policy_sources": [],
@@ -7574,7 +7570,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://surfshark.com/pricing",
-      "evidence_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9",
+      "evidence_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "f074856d6e771bd9a4c4"
@@ -7587,7 +7583,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7633,21 +7629,21 @@
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "0a10e57e10bc7ec2b928320c85ad04354ff25820b8b52700091ede6e8c44fac3"
+          "content_sha256": "59986979d5cd3052e6b4dd12194052bc5a8bd5ea3a5c2786ea014ded54e7f48c"
         },
         {
           "page_id": "pricing-monthly",
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9"
+          "content_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://surfshark.com/terms-of-service/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "8f6fb212beb93036ff4024b2782c27d9bcd223d5bf411f0b737e3b093686cff1"
+          "content_sha256": "18d46a706f586fd65902a62e4c0420cecfc32100e7e831e11f2482f17a2d66bc"
         }
       ],
       "policy_sources": [],
@@ -7655,7 +7651,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://surfshark.com/pricing",
-      "evidence_sha256": "0a10e57e10bc7ec2b928320c85ad04354ff25820b8b52700091ede6e8c44fac3",
+      "evidence_sha256": "59986979d5cd3052e6b4dd12194052bc5a8bd5ea3a5c2786ea014ded54e7f48c",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c67a1d1045ab618dcc72"
@@ -7668,7 +7664,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7676,9 +7672,9 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 2.29,
+      "advertised_monthly": 2.39,
       "advertised_monthly_status": "machine_extracted",
-      "intro_total": 61.83,
+      "intro_total": 64.53,
       "intro_total_status": "machine_extracted",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
@@ -7686,9 +7682,9 @@
       "free_months_status": "machine_extracted",
       "service_months": 27,
       "service_months_status": "derived",
-      "effective_intro_monthly": 2.29,
+      "effective_intro_monthly": 2.39,
       "effective_intro_monthly_status": "derived",
-      "advertised_discount_pct": 89,
+      "advertised_discount_pct": 88,
       "advertised_discount_pct_status": "machine_extracted",
       "reference_price_total": 538.65,
       "reference_price_total_status": "machine_extracted",
@@ -7698,7 +7694,7 @@
       "renewal_period_months_status": "machine_extracted",
       "effective_renewal_monthly": 8.25,
       "effective_renewal_monthly_status": "derived",
-      "renewal_increase_pct": 260.262,
+      "renewal_increase_pct": 245.1883,
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
@@ -7714,21 +7710,21 @@
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "0a10e57e10bc7ec2b928320c85ad04354ff25820b8b52700091ede6e8c44fac3"
+          "content_sha256": "59986979d5cd3052e6b4dd12194052bc5a8bd5ea3a5c2786ea014ded54e7f48c"
         },
         {
           "page_id": "pricing-monthly",
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9"
+          "content_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://surfshark.com/terms-of-service/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "8f6fb212beb93036ff4024b2782c27d9bcd223d5bf411f0b737e3b093686cff1"
+          "content_sha256": "18d46a706f586fd65902a62e4c0420cecfc32100e7e831e11f2482f17a2d66bc"
         }
       ],
       "policy_sources": [],
@@ -7736,7 +7732,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://surfshark.com/pricing",
-      "evidence_sha256": "0a10e57e10bc7ec2b928320c85ad04354ff25820b8b52700091ede6e8c44fac3",
+      "evidence_sha256": "59986979d5cd3052e6b4dd12194052bc5a8bd5ea3a5c2786ea014ded54e7f48c",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "51a4827307b67296bd1e"
@@ -7749,7 +7745,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7793,7 +7789,7 @@
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9"
+          "content_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c"
         }
       ],
       "policy_sources": [],
@@ -7801,7 +7797,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://surfshark.com/pricing",
-      "evidence_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9",
+      "evidence_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9efb313e3a54a68109df"
@@ -7814,7 +7810,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7822,9 +7818,9 @@
       "promotion_label": null,
       "promotion_theme": null,
       "review_status": "automated_unreviewed",
-      "advertised_monthly": 1.99,
+      "advertised_monthly": 2.09,
       "advertised_monthly_status": "machine_extracted",
-      "intro_total": 53.73,
+      "intro_total": 56.43,
       "intro_total_status": "machine_extracted",
       "paid_months": 24,
       "paid_months_status": "machine_extracted",
@@ -7832,7 +7828,7 @@
       "free_months_status": "machine_extracted",
       "service_months": 27,
       "service_months_status": "derived",
-      "effective_intro_monthly": 1.99,
+      "effective_intro_monthly": 2.09,
       "effective_intro_monthly_status": "derived",
       "advertised_discount_pct": 89,
       "advertised_discount_pct_status": "machine_extracted",
@@ -7844,7 +7840,7 @@
       "renewal_period_months_status": "machine_extracted",
       "effective_renewal_monthly": 6.5833,
       "effective_renewal_monthly_status": "derived",
-      "renewal_increase_pct": 230.8208,
+      "renewal_increase_pct": 214.992,
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
@@ -7860,21 +7856,21 @@
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "0a10e57e10bc7ec2b928320c85ad04354ff25820b8b52700091ede6e8c44fac3"
+          "content_sha256": "59986979d5cd3052e6b4dd12194052bc5a8bd5ea3a5c2786ea014ded54e7f48c"
         },
         {
           "page_id": "pricing-monthly",
           "url": "https://surfshark.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "a36e2797a641a8137a481bf6205903fa3754253844ac1e16569def55521dd6b9"
+          "content_sha256": "5b83786acfaf2b6a59159806d85b35a039f60027b31a07e927db4838e1eaa99c"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://surfshark.com/terms-of-service/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "8f6fb212beb93036ff4024b2782c27d9bcd223d5bf411f0b737e3b093686cff1"
+          "content_sha256": "18d46a706f586fd65902a62e4c0420cecfc32100e7e831e11f2482f17a2d66bc"
         }
       ],
       "policy_sources": [],
@@ -7882,7 +7878,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://surfshark.com/pricing",
-      "evidence_sha256": "0a10e57e10bc7ec2b928320c85ad04354ff25820b8b52700091ede6e8c44fac3",
+      "evidence_sha256": "59986979d5cd3052e6b4dd12194052bc5a8bd5ea3a5c2786ea014ded54e7f48c",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9293fa81318fc24e9ad9"
@@ -7895,7 +7891,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -7941,14 +7937,14 @@
           "url": "https://torguard.net/vpn-deal/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9"
+          "content_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://torguard.net/terms.php",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "055b1d99261eb9d4c68bd531e8409190ea86140bcc4607019fe7014121d67cdf"
+          "content_sha256": "4f0060f5c0b0927dff2915097fd9ffd51e3d58e4d0ee923a0090dfb31d391dd0"
         }
       ],
       "policy_sources": [],
@@ -7956,7 +7952,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://torguard.net/vpn-deal/",
-      "evidence_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9",
+      "evidence_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "47d7888418e3b055decf"
@@ -7969,7 +7965,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8013,14 +8009,14 @@
           "url": "https://torguard.net/vpn-deal/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9"
+          "content_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://torguard.net/terms.php",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "055b1d99261eb9d4c68bd531e8409190ea86140bcc4607019fe7014121d67cdf"
+          "content_sha256": "4f0060f5c0b0927dff2915097fd9ffd51e3d58e4d0ee923a0090dfb31d391dd0"
         }
       ],
       "policy_sources": [],
@@ -8028,7 +8024,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://torguard.net/vpn-deal/",
-      "evidence_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9",
+      "evidence_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9ac16410e4210f99f8c6"
@@ -8041,7 +8037,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8087,14 +8083,14 @@
           "url": "https://torguard.net/vpn-deal/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9"
+          "content_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://torguard.net/terms.php",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "055b1d99261eb9d4c68bd531e8409190ea86140bcc4607019fe7014121d67cdf"
+          "content_sha256": "4f0060f5c0b0927dff2915097fd9ffd51e3d58e4d0ee923a0090dfb31d391dd0"
         }
       ],
       "policy_sources": [],
@@ -8102,7 +8098,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://torguard.net/vpn-deal/",
-      "evidence_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9",
+      "evidence_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "0ba302824f528f5e8584"
@@ -8115,7 +8111,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8159,14 +8155,14 @@
           "url": "https://torguard.net/vpn-deal/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9"
+          "content_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://torguard.net/terms.php",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "055b1d99261eb9d4c68bd531e8409190ea86140bcc4607019fe7014121d67cdf"
+          "content_sha256": "4f0060f5c0b0927dff2915097fd9ffd51e3d58e4d0ee923a0090dfb31d391dd0"
         }
       ],
       "policy_sources": [],
@@ -8174,7 +8170,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://torguard.net/vpn-deal/",
-      "evidence_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9",
+      "evidence_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "510b5fc424523feeefe7"
@@ -8187,7 +8183,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8233,14 +8229,14 @@
           "url": "https://torguard.net/vpn-deal/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9"
+          "content_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://torguard.net/terms.php",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "055b1d99261eb9d4c68bd531e8409190ea86140bcc4607019fe7014121d67cdf"
+          "content_sha256": "4f0060f5c0b0927dff2915097fd9ffd51e3d58e4d0ee923a0090dfb31d391dd0"
         }
       ],
       "policy_sources": [],
@@ -8248,7 +8244,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://torguard.net/vpn-deal/",
-      "evidence_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9",
+      "evidence_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400",
       "source_kind": "standard_public_page",
       "trend_eligible": false,
       "series_id": "704b246259859920e21e"
@@ -8261,7 +8257,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8305,14 +8301,14 @@
           "url": "https://torguard.net/vpn-deal/",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9"
+          "content_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://torguard.net/terms.php",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "055b1d99261eb9d4c68bd531e8409190ea86140bcc4607019fe7014121d67cdf"
+          "content_sha256": "4f0060f5c0b0927dff2915097fd9ffd51e3d58e4d0ee923a0090dfb31d391dd0"
         }
       ],
       "policy_sources": [],
@@ -8320,7 +8316,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://torguard.net/vpn-deal/",
-      "evidence_sha256": "217360a2b3e3761d477aaedecefee7d1ba469b4ed43a835b8e017a232681f6f9",
+      "evidence_sha256": "b15100c3b5a2eebdce7d4dc90230d32bc05f4b452706124900be88c23f4db400",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "be95a282231c8890d739"
@@ -8333,7 +8329,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8384,7 +8380,7 @@
           "url": "https://www.tunnelbear.com/account/checkout",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "b4942c8ed90643dbe5267f3c80098a236931b46206079c3f4537f86b2636b46c"
+          "content_sha256": "340f729559e9e6cc29a8a12c48a7a9474e3b3fbff87d54267202f4a40615f21f"
         },
         {
           "page_id": "subscription-terms",
@@ -8398,7 +8394,7 @@
           "url": "https://www.tunnelbear.com/autorenew-policy",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "d2f16c92910a8fe23a18eca1062b3d55c84eb590a9cbf3869767e3c44d90640e"
+          "content_sha256": "c10167db651b50c4945f2705593524161c386efc2eb69ed70f884181860108b1"
         },
         {
           "page_id": "cancellation-policy",
@@ -8426,7 +8422,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8477,7 +8473,7 @@
           "url": "https://www.tunnelbear.com/account/checkout",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "b4942c8ed90643dbe5267f3c80098a236931b46206079c3f4537f86b2636b46c"
+          "content_sha256": "340f729559e9e6cc29a8a12c48a7a9474e3b3fbff87d54267202f4a40615f21f"
         },
         {
           "page_id": "subscription-terms",
@@ -8491,7 +8487,7 @@
           "url": "https://www.tunnelbear.com/autorenew-policy",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "d2f16c92910a8fe23a18eca1062b3d55c84eb590a9cbf3869767e3c44d90640e"
+          "content_sha256": "c10167db651b50c4945f2705593524161c386efc2eb69ed70f884181860108b1"
         },
         {
           "page_id": "cancellation-policy",
@@ -8519,7 +8515,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8563,21 +8559,21 @@
           "url": "https://www.vpnunlimited.com/order/pickup",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "8352431abde99f57e49a2941c31ddfaebef0f65d62c45280d732fb4adee70b68"
+          "content_sha256": "e31ccfb88c461b0cc91849ec9e5396d8b0b8a9ca6020578a74991ba4ad12dde1"
         },
         {
           "page_id": "account-payment",
           "url": "https://www.vpnunlimited.com/help/faq/account-and-payment-questions",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "5ff964c6f6d5fafa2e4e89e0b956e5459d656e88af9d42c20a95b7a3044e0921"
+          "content_sha256": "ba4f7a1d3dedc16cbfea531adbc71ce518e42285b8528e42d72decf6bc4fb1b8"
         },
         {
           "page_id": "payment-methods",
           "url": "https://www.vpnunlimited.com/help/specials/vpn-payment-methods",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a8f50045c58beaf4adbc9be94c4ba396e7e2bcd2056ea33697e3e929c6ce9655"
+          "content_sha256": "e8c045c1520bec98ede8a8fe953f371e286e356dc06684e4407b4c849dc8144a"
         }
       ],
       "policy_sources": [],
@@ -8585,7 +8581,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.vpnunlimited.com/order/pickup",
-      "evidence_sha256": "8352431abde99f57e49a2941c31ddfaebef0f65d62c45280d732fb4adee70b68",
+      "evidence_sha256": "e31ccfb88c461b0cc91849ec9e5396d8b0b8a9ca6020578a74991ba4ad12dde1",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "7ab3c73cc9e796d33bc6"
@@ -8598,7 +8594,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8642,21 +8638,21 @@
           "url": "https://www.vpnunlimited.com/order/pickup",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "8352431abde99f57e49a2941c31ddfaebef0f65d62c45280d732fb4adee70b68"
+          "content_sha256": "e31ccfb88c461b0cc91849ec9e5396d8b0b8a9ca6020578a74991ba4ad12dde1"
         },
         {
           "page_id": "account-payment",
           "url": "https://www.vpnunlimited.com/help/faq/account-and-payment-questions",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "5ff964c6f6d5fafa2e4e89e0b956e5459d656e88af9d42c20a95b7a3044e0921"
+          "content_sha256": "ba4f7a1d3dedc16cbfea531adbc71ce518e42285b8528e42d72decf6bc4fb1b8"
         },
         {
           "page_id": "payment-methods",
           "url": "https://www.vpnunlimited.com/help/specials/vpn-payment-methods",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a8f50045c58beaf4adbc9be94c4ba396e7e2bcd2056ea33697e3e929c6ce9655"
+          "content_sha256": "e8c045c1520bec98ede8a8fe953f371e286e356dc06684e4407b4c849dc8144a"
         }
       ],
       "policy_sources": [],
@@ -8664,7 +8660,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.vpnunlimited.com/order/pickup",
-      "evidence_sha256": "8352431abde99f57e49a2941c31ddfaebef0f65d62c45280d732fb4adee70b68",
+      "evidence_sha256": "e31ccfb88c461b0cc91849ec9e5396d8b0b8a9ca6020578a74991ba4ad12dde1",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "3fe72c11773e4209f971"
@@ -8677,7 +8673,7 @@
       "billing_type": "non_recurring_prepaid",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8721,21 +8717,21 @@
           "url": "https://www.vpnunlimited.com/order/pickup",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "8352431abde99f57e49a2941c31ddfaebef0f65d62c45280d732fb4adee70b68"
+          "content_sha256": "e31ccfb88c461b0cc91849ec9e5396d8b0b8a9ca6020578a74991ba4ad12dde1"
         },
         {
           "page_id": "account-payment",
           "url": "https://www.vpnunlimited.com/help/faq/account-and-payment-questions",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "5ff964c6f6d5fafa2e4e89e0b956e5459d656e88af9d42c20a95b7a3044e0921"
+          "content_sha256": "ba4f7a1d3dedc16cbfea531adbc71ce518e42285b8528e42d72decf6bc4fb1b8"
         },
         {
           "page_id": "payment-methods",
           "url": "https://www.vpnunlimited.com/help/specials/vpn-payment-methods",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "a8f50045c58beaf4adbc9be94c4ba396e7e2bcd2056ea33697e3e929c6ce9655"
+          "content_sha256": "e8c045c1520bec98ede8a8fe953f371e286e356dc06684e4407b4c849dc8144a"
         }
       ],
       "policy_sources": [],
@@ -8743,7 +8739,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.vpnunlimited.com/order/pickup",
-      "evidence_sha256": "8352431abde99f57e49a2941c31ddfaebef0f65d62c45280d732fb4adee70b68",
+      "evidence_sha256": "e31ccfb88c461b0cc91849ec9e5396d8b0b8a9ca6020578a74991ba4ad12dde1",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "9424d689efcc6d0f95ee"
@@ -8756,7 +8752,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8800,7 +8796,7 @@
           "url": "https://www.vyprvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "e7adc75488fdfd0b843cec5f431b21f4a7e66f84b1a1e64c6b192e738fa9c8e2"
+          "content_sha256": "71f076ec0bdd5d411de90a7e5a3b27645e23a13cefb5939bb5061e955542afc3"
         }
       ],
       "policy_sources": [],
@@ -8808,7 +8804,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.vyprvpn.com/pricing",
-      "evidence_sha256": "e7adc75488fdfd0b843cec5f431b21f4a7e66f84b1a1e64c6b192e738fa9c8e2",
+      "evidence_sha256": "71f076ec0bdd5d411de90a7e5a3b27645e23a13cefb5939bb5061e955542afc3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c182438415c144036604"
@@ -8821,7 +8817,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8865,7 +8861,7 @@
           "url": "https://www.vyprvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "e7adc75488fdfd0b843cec5f431b21f4a7e66f84b1a1e64c6b192e738fa9c8e2"
+          "content_sha256": "71f076ec0bdd5d411de90a7e5a3b27645e23a13cefb5939bb5061e955542afc3"
         }
       ],
       "policy_sources": [],
@@ -8873,7 +8869,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.vyprvpn.com/pricing",
-      "evidence_sha256": "e7adc75488fdfd0b843cec5f431b21f4a7e66f84b1a1e64c6b192e738fa9c8e2",
+      "evidence_sha256": "71f076ec0bdd5d411de90a7e5a3b27645e23a13cefb5939bb5061e955542afc3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "392143cceb5709782dc5"
@@ -8886,7 +8882,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8930,7 +8926,7 @@
           "url": "https://www.vyprvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "e7adc75488fdfd0b843cec5f431b21f4a7e66f84b1a1e64c6b192e738fa9c8e2"
+          "content_sha256": "71f076ec0bdd5d411de90a7e5a3b27645e23a13cefb5939bb5061e955542afc3"
         }
       ],
       "policy_sources": [],
@@ -8938,7 +8934,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.vyprvpn.com/pricing",
-      "evidence_sha256": "e7adc75488fdfd0b843cec5f431b21f4a7e66f84b1a1e64c6b192e738fa9c8e2",
+      "evidence_sha256": "71f076ec0bdd5d411de90a7e5a3b27645e23a13cefb5939bb5061e955542afc3",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "48f56017f7f5ead06c79"
@@ -8951,7 +8947,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -8995,7 +8991,7 @@
           "url": "https://windscribe.com/upgrade",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "77a72b072391cf118817ac263b922c7424035dfa7c6a39a046f82efa9a43dbf5"
+          "content_sha256": "cf656c4f84bb9ef5c6131162954b9890472d5b7c3c0718ee2bde01b33d2040eb"
         }
       ],
       "policy_sources": [],
@@ -9003,7 +8999,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://windscribe.com/upgrade",
-      "evidence_sha256": "77a72b072391cf118817ac263b922c7424035dfa7c6a39a046f82efa9a43dbf5",
+      "evidence_sha256": "cf656c4f84bb9ef5c6131162954b9890472d5b7c3c0718ee2bde01b33d2040eb",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "bc07e4cfb22cc885c5d8"
@@ -9016,7 +9012,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -9060,7 +9056,7 @@
           "url": "https://windscribe.com/upgrade",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "77a72b072391cf118817ac263b922c7424035dfa7c6a39a046f82efa9a43dbf5"
+          "content_sha256": "cf656c4f84bb9ef5c6131162954b9890472d5b7c3c0718ee2bde01b33d2040eb"
         }
       ],
       "policy_sources": [],
@@ -9068,7 +9064,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://windscribe.com/upgrade",
-      "evidence_sha256": "77a72b072391cf118817ac263b922c7424035dfa7c6a39a046f82efa9a43dbf5",
+      "evidence_sha256": "cf656c4f84bb9ef5c6131162954b9890472d5b7c3c0718ee2bde01b33d2040eb",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "47eaa1cd1ef75bf67eae"
@@ -9081,7 +9077,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -9125,21 +9121,21 @@
           "url": "https://xvpn.io/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "06ded04d44fc27ba2e01b809ffe2760ddd18a057f156a2363c333cd1cca43efb"
+          "content_sha256": "4d6f589d6a925b70f57beae3ca0f6d9de5144e38a3b2a1bc54b50c978f42f7ea"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://xvpn.io/terms-service/pricing",
           "result": "content_missing",
           "method": "automated_browser",
-          "content_sha256": "78ce6a615cfbbe1fb6ff154ca073fe29f990f3ebb283ee4e0ea8fe969519db72"
+          "content_sha256": "203985eb03dd9e33ce1ae034e5d4dfd205c8bf314aa431cb3be78c60a3d377cb"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://xvpn.io/terms-service",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "5a13694e716f48d2492008923e23e46630936695b3bb2c0779aa376e817b52df"
+          "content_sha256": "d44ea984aa5ae4f9b0cd59e9a147a8fdd70b90a0dcbbb12b657e22c186fdfb7b"
         }
       ],
       "policy_sources": [],
@@ -9147,7 +9143,7 @@
       "checkout_observed_at": "2026-08-10T11:06:55Z",
       "checkout_evidence_sha256": "b8024b4cedf26a80c6094b87b06e7e4960fba27ea04d5cc6804f931ac66e0374",
       "source_url": "https://xvpn.io/pricing",
-      "evidence_sha256": "06ded04d44fc27ba2e01b809ffe2760ddd18a057f156a2363c333cd1cca43efb",
+      "evidence_sha256": "4d6f589d6a925b70f57beae3ca0f6d9de5144e38a3b2a1bc54b50c978f42f7ea",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "c78ccba34ad1451215bc"
@@ -9160,7 +9156,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -9204,21 +9200,21 @@
           "url": "https://xvpn.io/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "06ded04d44fc27ba2e01b809ffe2760ddd18a057f156a2363c333cd1cca43efb"
+          "content_sha256": "4d6f589d6a925b70f57beae3ca0f6d9de5144e38a3b2a1bc54b50c978f42f7ea"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://xvpn.io/terms-service/pricing",
           "result": "content_missing",
           "method": "automated_browser",
-          "content_sha256": "78ce6a615cfbbe1fb6ff154ca073fe29f990f3ebb283ee4e0ea8fe969519db72"
+          "content_sha256": "203985eb03dd9e33ce1ae034e5d4dfd205c8bf314aa431cb3be78c60a3d377cb"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://xvpn.io/terms-service",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "5a13694e716f48d2492008923e23e46630936695b3bb2c0779aa376e817b52df"
+          "content_sha256": "d44ea984aa5ae4f9b0cd59e9a147a8fdd70b90a0dcbbb12b657e22c186fdfb7b"
         }
       ],
       "policy_sources": [],
@@ -9226,7 +9222,7 @@
       "checkout_observed_at": "2026-08-10T11:06:55Z",
       "checkout_evidence_sha256": "5596219f6e652a7767052519f070d512d14b17fbadb633e47186f2bec51f63ac",
       "source_url": "https://xvpn.io/pricing",
-      "evidence_sha256": "06ded04d44fc27ba2e01b809ffe2760ddd18a057f156a2363c333cd1cca43efb",
+      "evidence_sha256": "4d6f589d6a925b70f57beae3ca0f6d9de5144e38a3b2a1bc54b50c978f42f7ea",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "f91ed5ad240fd0c86f93"
@@ -9239,7 +9235,7 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-11-30T08:43:00Z",
+      "captured_at": "2026-12-01T16:23:12Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
       "data_freshness_status": "current_capture",
@@ -9283,21 +9279,21 @@
           "url": "https://xvpn.io/pricing",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "06ded04d44fc27ba2e01b809ffe2760ddd18a057f156a2363c333cd1cca43efb"
+          "content_sha256": "4d6f589d6a925b70f57beae3ca0f6d9de5144e38a3b2a1bc54b50c978f42f7ea"
         },
         {
           "page_id": "renewal-pricing",
           "url": "https://xvpn.io/terms-service/pricing",
           "result": "content_missing",
           "method": "automated_browser",
-          "content_sha256": "78ce6a615cfbbe1fb6ff154ca073fe29f990f3ebb283ee4e0ea8fe969519db72"
+          "content_sha256": "203985eb03dd9e33ce1ae034e5d4dfd205c8bf314aa431cb3be78c60a3d377cb"
         },
         {
           "page_id": "subscription-terms",
           "url": "https://xvpn.io/terms-service",
           "result": "ok",
           "method": "automated_direct",
-          "content_sha256": "5a13694e716f48d2492008923e23e46630936695b3bb2c0779aa376e817b52df"
+          "content_sha256": "d44ea984aa5ae4f9b0cd59e9a147a8fdd70b90a0dcbbb12b657e22c186fdfb7b"
         }
       ],
       "policy_sources": [],
@@ -9305,7 +9301,7 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://xvpn.io/pricing",
-      "evidence_sha256": "06ded04d44fc27ba2e01b809ffe2760ddd18a057f156a2363c333cd1cca43efb",
+      "evidence_sha256": "4d6f589d6a925b70f57beae3ca0f6d9de5144e38a3b2a1bc54b50c978f42f7ea",
       "source_kind": "standard_public_page",
       "trend_eligible": true,
       "series_id": "d18bdade1baa3b4fa5c3"
