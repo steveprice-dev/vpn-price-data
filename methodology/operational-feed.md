@@ -50,16 +50,20 @@ date. The provider checkout remains authoritative.
 
 ## Detected price drops
 
-`feeds/dovpn/price-drops/latest.json` contains short-lived comparisons between
-successive accepted offers from the same provider, plan, duration, market and
-provider source URL. It is derived from the operational snapshots, not from the
-provider's advertised reference-price percentage. A drop qualifies when the
-upfront total falls by at least $2 and 3%, remains current, and was first
-observed within the previous 30 UTC calendar dates. Any price rise, source or
-plan switch ends that episode. A carried-forward record cannot be featured.
-A further reduction of at least $2 and 3% compared with the preceding accepted
-price starts a new episode, using that preceding price as its baseline and the
-new observation as its detection date. Smaller reductions do not extend the
-existing episode's 30-day window, nor do unchanged observations.
+`feeds/dovpn/price-drops/latest.json` compares upfront totals from accepted
+observations of the same provider, plan, paid and bonus months, billing type,
+market, currency and source URL. We use observed prices instead of advertised
+discount percentages. A reduction must reach both $2 and 3%.
+
+A qualifying drop stays in the feed while we continue to verify the lower
+price. We keep the original detection date and report the latest check separately.
+Any increase, even a partial rebound, ends that drop. A change to the offer or
+source also ends it, except for a documented source correction verified against
+identical captured evidence. Carried-forward prices cannot be featured.
+
+A further cut of at least $2 and 3% from the preceding accepted price starts
+a new comparison using that price and the new detection date. Smaller cuts and
+unchanged observations preserve the original comparison and date.
+
 The feed's `source_feed_generated_at` must match the operational feed used by a
 website, and checkout remains the final price authority.
