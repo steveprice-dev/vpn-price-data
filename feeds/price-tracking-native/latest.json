@@ -71,8 +71,8 @@
       "provider_id": "expressvpn",
       "provider_name": "ExpressVPN",
       "record_count": 6,
-      "fresh_record_count": 3,
-      "trend_eligible_record_count": 3,
+      "fresh_record_count": 6,
+      "trend_eligible_record_count": 6,
       "status": "current",
       "issue": null,
       "capture_results": {}
@@ -1780,18 +1780,18 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-12-24T06:23:23Z",
+      "captured_at": "2026-12-25T06:24:56Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
-      "data_freshness_status": "carried_forward",
+      "data_freshness_status": "current_capture",
       "tax_treatment_claim": "sales_tax_calculated_at_checkout",
       "promotion_label": null,
       "promotion_theme": null,
-      "review_status": "automated_stale_carry_forward",
+      "review_status": "automated_unreviewed",
       "advertised_monthly": 16.99,
-      "advertised_monthly_status": "machine_extracted",
+      "advertised_monthly_status": "derived",
       "intro_total": 16.99,
-      "intro_total_status": "derived",
+      "intro_total_status": "machine_extracted",
       "paid_months": 1,
       "paid_months_status": "machine_extracted",
       "free_months": 0,
@@ -1814,11 +1814,9 @@
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
-      "freshness_status": "carried_forward",
+      "freshness_status": "current",
       "validation_status": "automated_unreviewed",
-      "review_flags": [
-        "current_capture_missing_carried_forward"
-      ],
+      "review_flags": [],
       "manual_review_required": true,
       "sources": [
         {
@@ -1826,7 +1824,7 @@
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "666d93bc175bed75ef7f6d4ae32ec5503daf847a53871d72682f15e3181a21a5"
+          "content_sha256": "ffb85f8956880364181b6488fec78f43a87f9d447332096f4f7e439812a903ee"
         }
       ],
       "policy_sources": [],
@@ -1834,10 +1832,10 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/pricing",
-      "evidence_sha256": "666d93bc175bed75ef7f6d4ae32ec5503daf847a53871d72682f15e3181a21a5",
+      "evidence_sha256": "ffb85f8956880364181b6488fec78f43a87f9d447332096f4f7e439812a903ee",
       "source_kind": "standard_public_page",
-      "trend_eligible": false,
-      "upfront_eligible": false,
+      "trend_eligible": true,
+      "upfront_eligible": true,
       "series_id": "c1aba8446995ec634d5f"
     },
     {
@@ -1928,18 +1926,18 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-12-24T06:23:23Z",
+      "captured_at": "2026-12-25T06:24:56Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
-      "data_freshness_status": "carried_forward",
+      "data_freshness_status": "current_capture",
       "tax_treatment_claim": "sales_tax_calculated_at_checkout",
       "promotion_label": null,
       "promotion_theme": null,
-      "review_status": "automated_stale_carry_forward",
+      "review_status": "automated_unreviewed",
       "advertised_monthly": 14.99,
-      "advertised_monthly_status": "machine_extracted",
+      "advertised_monthly_status": "derived",
       "intro_total": 14.99,
-      "intro_total_status": "derived",
+      "intro_total_status": "machine_extracted",
       "paid_months": 1,
       "paid_months_status": "machine_extracted",
       "free_months": 0,
@@ -1962,11 +1960,9 @@
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
-      "freshness_status": "carried_forward",
+      "freshness_status": "current",
       "validation_status": "automated_unreviewed",
-      "review_flags": [
-        "current_capture_missing_carried_forward"
-      ],
+      "review_flags": [],
       "manual_review_required": true,
       "sources": [
         {
@@ -1974,7 +1970,7 @@
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "666d93bc175bed75ef7f6d4ae32ec5503daf847a53871d72682f15e3181a21a5"
+          "content_sha256": "ffb85f8956880364181b6488fec78f43a87f9d447332096f4f7e439812a903ee"
         }
       ],
       "policy_sources": [],
@@ -1982,10 +1978,10 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/pricing",
-      "evidence_sha256": "666d93bc175bed75ef7f6d4ae32ec5503daf847a53871d72682f15e3181a21a5",
+      "evidence_sha256": "ffb85f8956880364181b6488fec78f43a87f9d447332096f4f7e439812a903ee",
       "source_kind": "standard_public_page",
-      "trend_eligible": false,
-      "upfront_eligible": false,
+      "trend_eligible": true,
+      "upfront_eligible": true,
       "series_id": "4b673d9d848424a0f4b4"
     },
     {
@@ -2076,18 +2072,18 @@
       "billing_type": "recurring_subscription",
       "country_code": "US",
       "currency": "USD",
-      "captured_at": "2026-12-24T06:23:23Z",
+      "captured_at": "2026-12-25T06:24:56Z",
       "extraction_corrected_at": null,
       "extraction_correction": null,
-      "data_freshness_status": "carried_forward",
+      "data_freshness_status": "current_capture",
       "tax_treatment_claim": "sales_tax_calculated_at_checkout",
       "promotion_label": null,
       "promotion_theme": null,
-      "review_status": "automated_stale_carry_forward",
+      "review_status": "automated_unreviewed",
       "advertised_monthly": 22.99,
-      "advertised_monthly_status": "machine_extracted",
+      "advertised_monthly_status": "derived",
       "intro_total": 22.99,
-      "intro_total_status": "derived",
+      "intro_total_status": "machine_extracted",
       "paid_months": 1,
       "paid_months_status": "machine_extracted",
       "free_months": 0,
@@ -2110,11 +2106,9 @@
       "renewal_increase_pct_status": "derived",
       "refund_days": 30,
       "refund_days_status": "machine_extracted",
-      "freshness_status": "carried_forward",
+      "freshness_status": "current",
       "validation_status": "automated_unreviewed",
-      "review_flags": [
-        "current_capture_missing_carried_forward"
-      ],
+      "review_flags": [],
       "manual_review_required": true,
       "sources": [
         {
@@ -2122,7 +2116,7 @@
           "url": "https://www.expressvpn.com/pricing",
           "result": "ok",
           "method": "automated_browser",
-          "content_sha256": "666d93bc175bed75ef7f6d4ae32ec5503daf847a53871d72682f15e3181a21a5"
+          "content_sha256": "ffb85f8956880364181b6488fec78f43a87f9d447332096f4f7e439812a903ee"
         }
       ],
       "policy_sources": [],
@@ -2130,10 +2124,10 @@
       "checkout_observed_at": null,
       "checkout_evidence_sha256": null,
       "source_url": "https://www.expressvpn.com/pricing",
-      "evidence_sha256": "666d93bc175bed75ef7f6d4ae32ec5503daf847a53871d72682f15e3181a21a5",
+      "evidence_sha256": "ffb85f8956880364181b6488fec78f43a87f9d447332096f4f7e439812a903ee",
       "source_kind": "standard_public_page",
-      "trend_eligible": false,
-      "upfront_eligible": false,
+      "trend_eligible": true,
+      "upfront_eligible": true,
       "series_id": "c5f48a94b4894273fe64"
     },
     {
