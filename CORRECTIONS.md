@@ -63,3 +63,16 @@ plus EUR only for these three providers. USD-only feed and v1/v2 releases keep
 their original hashes. Each record retains its original observation time,
 source URL and evidence hash. Currency summaries and chart comparisons remain
 separate; the data does not compare euros with dollars.
+
+## December 28, 2026 — Private Internet Access three-year US offer
+
+The correct upfront charge for `pia/three-year-plus-three-free` was **$79.00 before tax**
+ for 39 months. The [12:57 UTC observation](feeds/price-tracking-native/snapshots/2026-12-28T125229Z.json)
+and the [corresponding featured feed](feeds/dovpn/snapshots/20261228T125905Z.json)
+reported $79.17. The collector missed a new checkout layout and multiplied
+the rounded $2.03 monthly equivalent by 39.
+
+The saved US order summary shows a $79.00 subtotal, $6.72 in local sales tax
+and an $85.72 total. The [earlier checkout observation](feeds/dovpn/comparison/snapshots/20261228T065910Z.json)
+also shows $79.00. The difference of $0.17 was a calculation error. Exclude it
+from price-change counts. The original snapshots and checksums remain unchanged.
